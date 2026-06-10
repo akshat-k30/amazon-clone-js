@@ -24,5 +24,5 @@ export function getDeliveryOptions(deliveryOptionId) {
       deliveryOption = option;
     }
   });
-  return deliveryOption || deliveryOptios[0];
+  return deliveryOption || deliveryOptions[0];
 }

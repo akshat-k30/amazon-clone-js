@@ -2,7 +2,7 @@ function Cart(localStorageKey) {
   const cart = {
     cartItems: undefined,
     loadFromStorage() {
-      cart = JSON.parse(localStorage.getItem(localStorageKey));
+      carthis.cartItemst = JSON.parse(localStorage.getItem(localStorageKey));
 
       if (!this.cartItems) {
         this.cartItems = [
@@ -70,6 +70,7 @@ function Cart(localStorageKey) {
       this.saveToStorage();
     },
   };
+  return cart;
 }
 
 const cart = Cart("cart-oop");
